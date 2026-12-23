@@ -863,6 +863,31 @@
     "reasoning": "TEZĂ: Transformarea unui autoturism într-un arme a cărei utilizare este interzisă | CONDIȚII: Culoarea roșie a sernaforului, indiferența față de urmări grave previzibile | EXCEPȚII: Nu se aplică în cazul utilizării în condiții normale de circulație | VERIFICARE DOSAR: Prezența faptului că vehiculul a fost utilizat în condiții de risc, în fața sernaforului roșu | CONSECINȚĂ: Sancțiunea penală pentru utilizarea abuzivă a unui vehicul ca arme"
   },
   {
+    "id": "udroiu-cp-ps-p21-4d8426",
+    "work": "Drept penal. Partea specială",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 6-a, C.H. Beck, București 2019",
+    "locator": "p. 21 · Jnfracțiuni con1ra persoanei",
+    "url": null,
+    "triggers": [
+      "victima",
+      "inculpatul",
+      "actionat",
+      "asemenea",
+      "fapta",
+      "faptul",
+      "spirt",
+      "acceptat",
+      "aprinde",
+      "cauza",
+      "cert",
+      "faptei",
+      "intentia indirecta",
+      "avertizari prezente"
+    ],
+    "reasoning": "TEZĂ: Intentia indirectă este recunoscută atunci când producerea unui risc inflamabil este inevitabilă în contextul acțiunii, chiar dacă nu există dorința de a suprima viața victimei | CONDIȚII: Avertizări ale persoanelor prezente, cunoașterea riscului real, faptul că glumele nu au presupus amenintare prin incendiu | EXCEPȚII: Lipsa de cunoștințe speciale nu exclude intentia indirectă, deoarece riscul este evident | VERIFICARE DOSAR: Declaratiile martorilor oculari, faptul că victima nu a cunoscut sau acceptat aprinderea brichetei | CONSECINȚĂ: Fapta este considerată infracțiune de omor conform deciziei Călăraș, Secția Penală, decizia nr. 151/2015, www.rolii.ro"
+  },
+  {
     "id": "udroiu-cp-ps-p22-dabb44",
     "work": "Drept penal. Partea specială",
     "author": "Mihail Udroiu",
@@ -1161,6 +1186,31 @@
       "retine"
     ],
     "reasoning": "TEZĂ: Omorul este calificat cu mobil material doar dacă interesul material este prezent la comiterea faptei și nu este obținut concomitent sau în contextul același eveniment; | CONDIȚII: Mobilul material trebuie să existe la comiterea faptei, nu după aceea, și nu poate fi rezultat din conflicte personale; | EXCEPȚII: Nu se retine agravanta dacă omorul este comis din razbunare sau din conflicte personale, chiar dacă urmează un folos material; | VERIFICARE DOSAR: Se verifică dacă autorul a avut un mobil material la comiterea faptei și dacă acesta a fost premeditat; | CONSECINȚĂ: Se retine agravanta de art. 189 alin. (I) lit. b) NCP doar dacă mobilul material este confirmat în momentul comiterii faptei, nu în urma ei."
+  },
+  {
+    "id": "udroiu-cp-ps-p32-7479d6",
+    "work": "Drept penal. Partea specială",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 6-a, C.H. Beck, București 2019",
+    "locator": "p. 32",
+    "url": null,
+    "triggers": [
+      "art. 189",
+      "art. 189 CP",
+      "art. 188",
+      "material",
+      "alin",
+      "interes",
+      "penala",
+      "decizia",
+      "fapta",
+      "inculpatul",
+      "omorul",
+      "omorului",
+      "urmare",
+      "autorul"
+    ],
+    "reasoning": "TEZĂ: Interesul material se înțelege ca orice avantaj patrimonial direct obținut prin moartea victimei, inclusiv sume de bani promise în cazul omorului comis pentru a obține moștenirea (art. 189 alin. (1) lit. b) NCP) | CONDIȚII: Există o promisiune clară de plată pentru omor, în mod direct legată de moștenirea victimei | EXCEPȚII: Nu se aplică dacă participanții nu cunoaște sau nu au acordat interesul material | VERIFICARE DOSAR: Se verifică dacă există o intenție clară de a obține bani prin moartea victimei și dacă au fost promise sume de bani (35.000 euro și 5.000-10.000 euro) | CONSECINȚĂ: Retinerea agravanții prevăzute de art. 189 alin. (1) lit. b) NCP și posibilă retinerea premeditării (C.A. Craiova, dec. nr. 161712015; Trib. Suprem, dec. nr. 132111977; ÎCCJ, dec. nr. 204712008)"
   },
   {
     "id": "udroiu-cp-ps-p33-b64636",
@@ -1486,6 +1536,31 @@
       "bata"
     ],
     "reasoning": "TEZĂ: Omorul prin cruzimi este aplicat atunci când victima suferă suferințe severe, cu intensitate și durată semnificative, în mod repetat și savarșit, ceea ce indică o intenție de a o ucide | CONDIȚII: Lovirea cu intensitate deosebită, pe suprafață mare a corpului, pe o durată mare, cu obiecte ascuțite sau dure, în condiții care cauzează moarte în chinuri | EXCEPȚII: Nu există intentie depășită, deci nu se aplică infracțiunea de loviri cauzatoare de moarte | VERIFICARE DOSAR: Se verifică durata, intensitatea, modul de aplicare a lovițelor și existența suferinței permanente | CONSECINȚĂ: Pedeapsa este detenție pe viață sau închisoare de 15–25 ani, cu interzicere a exercitării drepturilor prevăzute în art. 66 NCP, iar răspunderea este imprescriptibilă"
+  },
+  {
+    "id": "udroiu-cp-ps-p45-c116e6",
+    "work": "Drept penal. Partea specială",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 6-a, C.H. Beck, București 2019",
+    "locator": "p. 45 · Infracțiuni contra persoanei",
+    "url": null,
+    "triggers": [
+      "art. 2",
+      "art. 11",
+      "dreptul",
+      "europeana",
+      "alte",
+      "articole",
+      "conven",
+      "drept",
+      "muri",
+      "reclamantii",
+      "acestuia",
+      "administrarea",
+      "alege",
+      "alta"
+    ],
+    "reasoning": "TEZĂ: Art. 2 din Convenția europeană a drepturilor omului nu conferă un drept la moarte, ci reglementează dreptul la viață în sensul protejării integrității fizice și a libertății de a fi supus unui tratament medical definitiv; acesta nu are legătură cu alegerea persoanei de a înceta viața sau cu dreptul de a se autodetermina viața; protecția este asigurată prin alte articole ale Convenției sau prin instrumente internaționale | CONDIȚII: Există o distincție între dreptul la viață (art. 2) și dreptul de a muri (art. 11) | EXCEPȚII: Art. 2 nu poate fi interpretat ca un drept la autodeterminare a vieții | VERIFICARE DOSAR: Se verifică dacă tratamentul este administrat sau sistat în mod final și dacă este în conformitate cu dreptul la viață | CONSECINȚĂ: Administrarea sau sistarea unui tratament medical definitiv trebuie să fie justificată și să nu încalce dreptul la viață conform art. 2 al Convenției"
   },
   {
     "id": "udroiu-cp-ps-p45-587af0",
@@ -13528,6 +13603,31 @@
     "reasoning": "TEZĂ: Persoana care este autoră a infracțiunii de marturie mincinoasă nu poate fi persoana care a fost interdictă de lege să fie audită ca martor | CONDIȚII: existența interdictiei legale de a fi audiat ca martor, refuzul de a declara în calitate de martor în cazurile prevăzute de lege, faptul că persoana a renunțat la calitatea de parte civilă într-un proces penal din oficiu | EXCEPȚII: nu se poate retine calitatea de autor dacă declararea a fost administrată nelegal și ulterior exclusă juridic și material | VERIFICARE DOSAR: se verifică dacă persoana a fost interdictă de lege să fie audiată ca martor, dacă a refuzat să dea declarație, dacă a fost notificată în calitate de martor, dacă a fost ascultată ca martor în calitate de minor peste 14 ani | CONSECINȚĂ: se poate retine calitatea de autor doar dacă nu există interdicție legală sau refuz valid, iar în cazul declarației mincinoase nelegal administrate, nu se poate retine infracțiunea"
   },
   {
+    "id": "udroiu-cp-ps-p485-460664",
+    "work": "Drept penal. Partea specială",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 6-a, C.H. Beck, București 2019",
+    "locator": "p. 485 · Infracțiuni contra infopLUiriijusti(iei",
+    "url": null,
+    "triggers": [
+      "art. 272 CP",
+      "mincinoase",
+      "mincinoasa",
+      "face",
+      "acestuia",
+      "activ",
+      "decid",
+      "esentiale",
+      "imprejurari",
+      "impreuna",
+      "infractiunii",
+      "intrebat",
+      "martorului",
+      "coautorat"
+    ],
+    "reasoning": "TEZĂ: Coautoratul se retine în cazurile în care mai mulți experti sau interpreti decid împreună să insereze afirmații mincinoase în raport sau traducere; aceste ipoteze sunt teoretice, fără cazuri practice; dacă instigarea se face prin corupere, constrangere sau intimidare, se retine infracțiunea de influențare a declarării (art. 272 alin. (1) NCP); o persoană juridică nu poate fi subiect activ nemijlocit, dar poate fi complice sau instigator; subiectul pasiv este statul, iar secundar persoana fizică sau juridică cu drepturi vătimate; elementul material constă în afirmații mincinoase sau omisiuni privind faptele esențiale, într-o cauză penala, civilă, disciplinară sau altă, cu atenție la intrebarea expresa privind imprejurările esențiale | CONDIȚII: Există afirmații mincinoase sau omisiuni privind faptele esențiale, intrebarea expresa privind imprejurările esențiale este adresată | EXCEPȚII: Nu există cazuri practice de coautorat; instigarea prin corupere se regăsește ca influențare a declarării | VERIFICARE DOSAR: Se verifică dacă ex"
+  },
+  {
     "id": "udroiu-cp-ps-p486-70c19a",
     "work": "Drept penal. Partea specială",
     "author": "Mihail Udroiu",
@@ -16127,6 +16227,31 @@
     "reasoning": "TEZĂ: Pretinderea, primirea sau acceptarea de foloase necuvenite este infracțiune atunci când este în legătură cu indeplinirea, neindeplinirea, intârzierea sau efectuarea unui act privitor la indatoririle de serviciu | CONDIȚII: Fapta trebuie să se împlinească în legătură cu un act de serviciu, indiferent dacă actul a fost efectuat sau nu | EXCEPȚII: Nu este infracțiune dacă funcționarul public asimilat art. 175 alin. (2) NCP primește bani pentru serviciu public legal solicitat | VERIFICARE DOSAR: Se verifică dacă există o promisiune sau pretindere de bani în legătură cu un act de serviciu public | CONSECINȚĂ: Fapta este tipică doar în cazul neindeplinirii, intârzierii sau efectuării unui act contrar indatoririlor de serviciu"
   },
   {
+    "id": "udroiu-cp-ps-p574-82c4bd",
+    "work": "Drept penal. Partea specială",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 6-a, C.H. Beck, București 2019",
+    "locator": "p. 574",
+    "url": null,
+    "triggers": [
+      "indeplinirii",
+      "acceferiirii",
+      "acceptarea",
+      "acestor",
+      "actu",
+      "actului",
+      "alte",
+      "aparpn",
+      "atat",
+      "atribufiile",
+      "bani",
+      "concomitent",
+      "pretinderea",
+      "primirea"
+    ],
+    "reasoning": "TEZĂ: Pretinderea, primirea sau acceptarea de promisiuni de bani sau alte foloase necuvenite poate fi sivdrșitii înainte, concomitent sau ulterior indeplinirii, neindeplinirii, acceptării sau întârzierii actului ce intră în atribuiile de serviciu ale funcționarului, respectiv indeplinirii actului contrar acestor indatoriri | CONDIȚII: Indepărtarea sau acceptarea de foloase necuvenite în orice fază a exercitării atribuiilor de serviciu | EXCEPȚII: Nu se aplică în cazul în care intervenția este necesară pentru protejarea unei valori | VERIFICARE DOSAR: Se verifică dacă funcționarul a primit sau acceptat promisiuni de bani sau alte foloase necuvenite în contextul exercitării atribuiilor de serviciu | CONSECINȚĂ: Intervenția necesară protejează o valoare a drepturilor, conform DCC nr. 650/2018 (M.Of. nr. 97 din 7 februarie 2019), p. 54"
+  },
+  {
     "id": "udroiu-cp-ps-p577-0493dd",
     "work": "Drept penal. Partea specială",
     "author": "Mihail Udroiu",
@@ -16575,6 +16700,31 @@
       "remiterea efectivă"
     ],
     "reasoning": "TEZĂ: Darea de mită presupune remiterea efectivă a bunurilor necuvenite și primirea de către mituit | CONDIȚII: Bunurile trebuie oferite efectiv, indiferent de acceptarea sau refuzul mituitului; ofertă trebuie să fie precisă, neechivocă și concretă, înțeleasă de functionar | EXCEPȚII: Dacă oferta este respinsă de mituit, se retine doar comiterea de dară de mită, nu și luarea de mită | VERIFICARE DOSAR: Se verifică dacă au fost oferite și primite bani sau foloase necuvenite, dacă ofertă este concretă și înțeleasă de functionar | CONSECINȚĂ: Se recunoaște infracțiunea de dară de mită, nu și luarea de mită dacă nu există primire efectivă de către mituit"
+  },
+  {
+    "id": "udroiu-cp-ps-p592-9d8bd9",
+    "work": "Drept penal. Partea specială",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 6-a, C.H. Beck, București 2019",
+    "locator": "p. 592",
+    "url": null,
+    "triggers": [
+      "public",
+      "bani",
+      "foloase",
+      "alte",
+      "darea",
+      "functionarul",
+      "serviciu",
+      "acestor",
+      "contrar",
+      "fndeplinirii",
+      "legatura",
+      "necuvenite",
+      "promisiunea",
+      "ofertă"
+    ],
+    "reasoning": "TEZĂ: În contextul infracțiunii de dăre de mită, promisiunea, oferirea sau darea de bani sau alte folo"
   },
   {
     "id": "udroiu-cp-ps-p593-e83de2",
@@ -18075,6 +18225,31 @@
       "exercitiul"
     ],
     "reasoning": "TEZĂ: Amenintarea sau lovirea efectuate de o persoană în exercițiul atribuițiilor sale de serviciu constituie o infracțiune agravată | CONDIȚII: Fapta trebuie să fie comisă de o persoană în exercițiul atribuițiilor sale de serviciu și să fie urmată de amenințare sau violență | EXCEPȚII: Dacă subiectul nu este în exercițiul atribuițiilor de serviciu, se retine infracțiunea de amenințare sau lovire | VERIFICARE DOSAR: Se verifică dacă persoana a fost în exercițiul atribuițiilor de serviciu și dacă a fost amenințată sau lovită imediat după utilizarea expresiilor jignitoare | CONSECINȚĂ: Se aplică forma agravată prevăzută de art. 296 alin. (2) teza a 11-a NCP, care absoarbe forma de bază și prima variantă agravată"
+  },
+  {
+    "id": "udroiu-cp-ps-p643-6935bb",
+    "work": "Drept penal. Partea specială",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 6-a, C.H. Beck, București 2019",
+    "locator": "p. 643 · Infracțiuni de serviciu",
+    "url": null,
+    "triggers": [
+      "art. 250 CP",
+      "forma",
+      "persoane",
+      "serviciu",
+      "abuziva",
+      "infracțiunea",
+      "infracțiunii",
+      "abuzivii",
+      "agravata",
+      "alin",
+      "cercetare",
+      "fapta",
+      "infrac",
+      "abuz în serviciu"
+    ],
+    "reasoning": "TEZĂ: Abuzul în serviciu constă în neîndeplinirea sau îndeplinirea defectuoasă a unui act de către un funcționar public în exercițiul atribuțiilor sale, care cauzează o pagubă sau vătămare a drepturilor sau intereselor legitime ale unei persoane fizice sau juridice (an. 297 alin. (1) NCP) | CONDIȚII: Funcționarul trebuie să îndeplinească atribuțiile sale de serviciu și să cauzeze vătămare sau pagubă | EXCEPȚII: Nu se aplică pentru faptele care nu implică îndeplinirea sau neîndeplinirea unui act în exercițiul atribuțiilor | VERIFICARE DOSAR: Se verifică dacă funcționarul a îndeplinit sau nu atribuțiile sale de serviciu și dacă a cauzat vătămare sau pagubă | CONSECINȚĂ: Se aplică infracțiunea de abuz în serviciu, care se asimilează în cazuri speciale cu abuzul de putere"
   },
   {
     "id": "udroiu-cp-ps-p640-9d73a4",
@@ -20227,6 +20402,31 @@
     "reasoning": "TEZĂ: Infracțiunea de fals în declaratii se comite cu intenție directă | CONDIȚII: Existenta intenției directe de a da o declaratie falsa; fapta se consuma la realizarea declaratiei false | EXCEPȚII: Nu se aplică coautoratul pentru fals în declaratii; funcționarul care nu cunoaște caracterul fals nu este participant | VERIFICARE DOSAR: Se verifică dacă există intenție directă și dacă declaratia a fost falsă în fața unui funcționar public | CONSECINȚĂ: Sancțiunea este inchisoarea de la 6 luni la 3 ani sau amenda de 180-300 zile"
   },
   {
+    "id": "udroiu-cp-ps-p721-4f5f64",
+    "work": "Drept penal. Partea specială",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 6-a, C.H. Beck, București 2019",
+    "locator": "p. 721 · Falsuri 1it1i1Scrisuri",
+    "url": null,
+    "triggers": [
+      "art. 268 CP",
+      "art. 273 CP",
+      "art. 25",
+      "declaratia",
+      "declaratii",
+      "public",
+      "adevarului",
+      "avere",
+      "fals",
+      "inscrierea",
+      "proprietar",
+      "speciala",
+      "același",
+      "constiind"
+    ],
+    "reasoning": "TEZĂ: În cazul în care un funcționar public este informat despre caracterul fals al unei declarații făcute în fața sa, dar nu semnalează imediat organele judiciare, se va menține întracțiunea neavizată a sesizării prevăzută de art. 267 NCP. De asemenea, fapta de a face o declarație falsă, care nu este supusă unei reglementări penale speciale privind veridicitatea ei, constituie infracțiune de fals în declaratii, conform doctrinei care evidențiază că legea prevede două cerințe esențiale: 1) declarația trebuie să servească la producerea de consecințe juridice pentru sine sau pentru altul (fără a fi necesară realizarea efectivă a acestei consecințe); 2) declarația nu trebuie să fie supusă unei reglementări penale speciale privind veridicitatea ei; dacă declarația falsă are o incriminare specială (ex: inducerea în eroare a organelor judiciare - art. 268 NCP, sau marturie minciinoasă - art. 273 NCP), atunci se retine doar acea normă specială. În cazul în care o persoană se prezintă ca altcineva în fața unui notar public și declara necoresp"
+  },
+  {
     "id": "udroiu-cp-ps-p722-42fb80",
     "work": "Drept penal. Partea specială",
     "author": "Mihail Udroiu",
@@ -21250,6 +21450,31 @@
       "hotărâre judiciară"
     ],
     "reasoning": "TEZĂ: Refuzul nejustificat de a respecta o hotărâre judiciară privind legătura personală a minorului cu parintele său constituie o fapta de impiedicare a legăturii personale | CONDIȚII: Repetabilitatea faptei, existența unui refuz nejustificat și demonstrarea unei interdicții sistemate a legăturii personale | EXCEPȚII: Nu este tipică o singură impiedicare fără repetabilitate | VERIFICARE DOSAR: Se verifică refuzul de a respecta hotărârea civilă, prescrierea retetei, izolarea minorului și transmisiunea de informații nocive | CONSECINȚĂ: Se recunoaște ca fapta de impiedicare a legăturii personale cu minor, cu urmări periculoase pentru educație și dezvoltare a minorului"
+  },
+  {
+    "id": "udroiu-cp-ps-p757-dc237c",
+    "work": "Drept penal. Partea specială",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 6-a, C.H. Beck, București 2019",
+    "locator": "p. 757",
+    "url": null,
+    "triggers": [
+      "art. 379",
+      "art. 20 CP",
+      "inculpat",
+      "mamei",
+      "minorei",
+      "acesta",
+      "actiunile",
+      "alin",
+      "forma",
+      "mama",
+      "minora",
+      "minorul",
+      "sustin",
+      "activ"
+    ],
+    "reasoning": "TEZĂ: Forma de vinovatie a vinovății în art. 379 alin. (2) NCP se stabilește prin demonstrarea unei impiedicări repetate a legăturii personale a parintelui cu minorul, în contextul unei încredințări judecatorești | CONDIȚII: a) existența unui subiect activ nemijlocit (parinte) care a fost încredințat minorului prin hotărâre judecatorească și locuiește cu el; b) existența unui subiect pasiv (parinte) impiedicat să aibă legături personale cu minor; c) existența unui minor încredințat prin hotărâre judecatorească și care locuiește cu parintele activ; d) impiedicarea repetată a parintelui să aibă legături personale cu minor, în condițiile stabilite de hotărâre judecatorească | EXCEPȚII: nu se aplică dacă impiedicarea este o consecință a acțiunilor mamei sau a familiei, fără a fi demonstrată ca pericol imediat pentru sănătatea minorei | VERIFICARE DOSAR: se verifică dacă există probe obiective (medicale, familiale) anterioare conflictului și dacă sunt în concordanță cu concluziile instanței civile | CONSECINȚĂ: se retine comiterea infracți"
   },
   {
     "id": "udroiu-cp-ps-p758-421c00",
@@ -24252,6 +24477,31 @@
     "reasoning": "TEZĂ: Dreptul de a obține reparație este concret, cert și efectiv și poate viza repararea prejudiciului moral sau material | CONDIȚII: Criteriile de justificare a măsurilor privative de libertate și netemeinicia acuzației sunt autonome și dau dreptul la reparare | EXCEPȚII: Instanța civilă nu poate depăși statuările ale instanței penale privind nelegalitatea măsurii privative de libertate | VERIFICARE DOSAR: Se verifică dacă există respingere expresă a criticilor de nelegalitate sau dacă măsura a fost legală de la un anumit moment | CONSECINȚĂ: Instanța civilă trebuie să respecte deciziile instanței penale privind legalitatea măsurii privative de libertate"
   },
   {
+    "id": "udroiu-cpp-pg-p84-4bf561",
+    "work": "Sinteze de procedură penală. Partea generală, Vol. I",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 4-a, C.H. Beck, 2023",
+    "locator": "p. 84",
+    "url": null,
+    "triggers": [
+      "art. 540",
+      "civilă",
+      "daune",
+      "decizia",
+      "instanța",
+      "morale",
+      "nepublicată",
+      "secția",
+      "apreciată",
+      "nelegală",
+      "reclamantului",
+      "timp",
+      "arestarea",
+      "CtEDO"
+    ],
+    "reasoning": "TEZĂ: Art. 540 C.proc.pen. prevede daune materiale și morale pentru arestarea preventivă nelegală | CONDIȚII: arestarea preventivă apreciată de instanță civilă ca nelegală, durata specificată, tipul daunii (materiale sau morale) | EXCEPȚII: nu se aplică dacă nu există o arestare nelegală apreciată de instanță civilă | VERIFICARE DOSAR: durata arestării, tipul daunii, decizia instanței civile, natura arestării (prevenție) | CONSECINȚĂ: despăgubiri materiale și morale în conformitate cu deciziile instanțelor civile (ex. 2.890 lei, 11.000 lei, 5.000 lei, etc.)"
+  },
+  {
     "id": "udroiu-cpp-pg-p85-83cca9",
     "work": "Sinteze de procedură penală. Partea generală, Vol. I",
     "author": "Mihail Udroiu",
@@ -26602,6 +26852,31 @@
     "reasoning": "TEZĂ: Dispunerea continuării urmăririi penale față de suspect este legală doar dacă este temeinică și fundamentată de probe; | CONDIȚII: Există probe administrative, constatărea lipsă a impedimentelor, convingerea procurorului că a fost comisă o infracțiune; | EXCEPȚII: În cazul infracțiunilor flagrante, procurorul poate dispune simultan continuarea urmăririi și punerea în mișcare a acțiunii penale; | VERIFICARE DOSAR: Se verifică dacă există probe, dacă este confirmată lipsa impedimentelor, dacă procurorul are convingere că a fost comisă infracțiune; | CONSECINȚĂ: Procurorul poate dispune continuarea urmăririi, fără confirmare de la ierarh, și poate acorda calitatea de inculpat în cazuri speciale."
   },
   {
+    "id": "udroiu-cpp-pg-p147-760556",
+    "work": "Sinteze de procedură penală. Partea generală, Vol. I",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 4-a, C.H. Beck, 2023",
+    "locator": "p. 147 · Acțiunea penală și acțiunea civilă în procesul penal",
+    "url": null,
+    "triggers": [
+      "art. 1",
+      "art. 307 CPP",
+      "art. 83 CPP",
+      "drept",
+      "proc",
+      "suspect",
+      "suspectul",
+      "arestat",
+      "dreptul",
+      "drepturile",
+      "inculpat",
+      "penale",
+      "procesuale",
+      "urmăririi"
+    ],
+    "reasoning": "TEZĂ: Suspectul are aceleași drepturi și îndatoriri procesuale ca și inculpat, fie enumerate explicit de legiuitor, fie prin ferirea generică a drepturilor subiecților procesuali principali. În schimb, suspectul nu poate fi arestat preventiv, nici arestat la domiciliu, nici supus măsurii controlului judiciar, inclusiv pe cauțiune. În ceea ce privește dreptul de a consulta dosarul, suspectul are un drept virtual, care se reflectă în practică mai degrabă ca o vocație decât ca un drept concret și efectiv, iar în cazul inculpatului, această limitare nu poate depăși o durată de 10 zile în cursul urmăririi penale. Articolul care prevede dreptul persoanei care a dobândit calitatea de suspect de a fi adusă la cunoștință de procuror sau de organul de cercetare penală, de îndată și înainte de prima sa audiere, privind fapta pentru care este suspectată și încadrarea juridică a acesteia, este menționat ca fiind într-o relație de tip de drept procesual, iar drepturile procesuale prevăzute la un articol al Codului de procedură penală sunt considera"
+  },
+  {
     "id": "udroiu-cpp-pg-p147-e727a5",
     "work": "Sinteze de procedură penală. Partea generală, Vol. I",
     "author": "Mihail Udroiu",
@@ -26825,6 +27100,31 @@
       "prevăzute"
     ],
     "reasoning": "TEZĂ: Minorii sub 14 ani și instituțiile publice nu pot fi inculpați | CONDIȚII: Sub 14 ani la comiterea infracțiunii, statul, autoritățile publice sau instituțiile publice în exercitarea unei activități publice | EXCEPȚII: Dacă infracțiunea este săvârșită în exercitarea unei activități care nu este domeniu privat | VERIFICARE DOSAR: Se verifică dacă inculpatul este minor sub 14 ani sau instituție publică și dacă a fost săvârșită în exercitarea unei activități publice | CONSECINȚĂ: Se aduc la cunoștință drepturile și obligațiile procesuale, se face proces-verbal și se aplică măsuri preventive excepționale conform art. 243 C.proc.pen."
+  },
+  {
+    "id": "udroiu-cpp-pg-p153-175ce9",
+    "work": "Sinteze de procedură penală. Partea generală, Vol. I",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 4-a, C.H. Beck, 2023",
+    "locator": "p. 153 · Acțiunea penală și acțiunea civilă în procesul penal",
+    "url": null,
+    "triggers": [
+      "art. 505",
+      "comunicarea",
+      "face",
+      "judiciar",
+      "minorul",
+      "minorului",
+      "organul",
+      "persoana",
+      "prevăzute",
+      "adult",
+      "află",
+      "alin",
+      "căreia",
+      "alin. (4)"
+    ],
+    "reasoning": "TEZĂ: Comunicarea informațiilor prevăzute la art. 505 alin. (4) și (6) C.proc.pen. se face către un alt adult desemnat de minor și acceptat de organul judiciar, sau către o altă persoană aleasă de organul judiciar, ținând seama de interesul superior al minorului | CONDIȚII: Părinții sau tutorele, curatorul sau persoana în îngrijirea minorului nu sunt găsiți sau comunicarea ar fi contrară interesului superior al minorului sau ar afecta desfășurarea procesului penal | EXCEPȚII: Dacă minorul desemnează un alt adult acceptat de organul judiciar sau circumstanțele de neconformitate se încheie | VERIFICARE DOSAR: Se verifică dacă părinții, tutorele, curatorul sau persoana în îngrijirea minorului sunt găsiți sau dacă comunicarea ar afecta procesul penal | CONSECINȚĂ: Comunicarea se face către un adult desemnat și acceptat sau către o persoană aleasă de organul judiciar, în funcție de situație"
   },
   {
     "id": "udroiu-cpp-pg-p154-35bfc3",
@@ -29925,6 +30225,31 @@
       "răspunderea penală"
     ],
     "reasoning": "TEZĂ: Deceșul unui inculpat sau a unei persoane juridice oprește răspunderea penală a subiectului procesual | CONDIȚII: Deceșul survine înainte de continuarea urmăririi penale de către procuror | EXCEPȚII: Deceșul unuia dintre infractori nu oprește punerea în mișcare a acțiunii penale față de ceilalți | VERIFICARE DOSAR: Se verifică dacă decesul a avut loc înainte de continuarea urmăririi penale și dacă există participanți penale | CONSECINȚĂ: Acțiunea penală se oprește față de decesul inculpatului, dar poate continua față de ceilalți infractori"
+  },
+  {
+    "id": "udroiu-cpp-pg-p250-238e94",
+    "work": "Sinteze de procedură penală. Partea generală, Vol. I",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 4-a, C.H. Beck, 2023",
+    "locator": "p. 250",
+    "url": null,
+    "triggers": [
+      "art. 1",
+      "art. 236 CP",
+      "art. 218 CP",
+      "art. 220 CP",
+      "art. 7",
+      "legea",
+      "penale",
+      "victimei",
+      "imprescriptibile",
+      "infracțiuni",
+      "infracțiunii",
+      "infracțiunile",
+      "minor",
+      "penală"
+    ],
+    "reasoning": "TEZĂ: Imprescriptibilitatea răspunderii penale pentru omor (art. 188 C.pen.), omor calificat (art. 189 C.pen.), lovirile sau vătămările cauzatoare de moarte (art. 195 C.pen.), tâlhăria urmată de moarte (art. 236 C.pen.), viol (art. 218 C.pen.) și act sexual cu minor (art. 220 C.pen.) se aplică atât pentru forme tentate, cât și consumate, inclusiv în cazul infracțiunilor complexe care le absorb; această obligație este susținută de jurisprudența CtEDO (cauza Mocanu ș.a. c. României) și de art. 153 alin. (3) C.pen., care permite aplicarea retroactivă a legii penale mai severe, în contradicție cu art. 7 par. 1 C.E. | CONDIȚII: Infracțiuni prevăzute de art. 188, 189, 195, 236, 218, 220 C.pen. | EXCEPȚII: Uciderea la cererea victimei, uciderea din culpă, determinarea sau înlesnirea sinuciderii | VERIFICARE DOSAR: Prezența formei infracțiunii, a termenului de prescripție, a formei tentate sau consumate, a existenței unui act de vătămare sau moarte | CONSECINȚĂ: Răspunderea penală este imprescriptibilă și se exercită împotriva succesorilor pe"
   },
   {
     "id": "udroiu-cpp-pg-p251-831cc3",
@@ -34397,6 +34722,31 @@
       "împotriva"
     ],
     "reasoning": "TEZĂ: Înființarea unei secții specializate în Ministerul Public cu competență exclusivă de a ancheta infracțiunile săvârșite de judecători și procurori este permisă doar dacă este justificată de imperative obiective și verificabile legate de buna administrare a justiției | CONDIȚII: Există o justificare obiectivă și verificabilă legată de buna administrare a justiției | EXCEPȚII: Nu este permisă dacă riscul de a fi folosită ca instrument de control politic aduce atingere independenței judecătorilor și procurorilor | VERIFICARE DOSAR: Se verifică dacă există justificare obiectivă și dacă sunt prezentate garanții care protejează independența magistraților | CONSECINȚĂ: Competența de a ancheta este exercitată doar cu respectarea cerințelor art. 47 și 48 C.proc.pen. și fără a compromite independența magistraților"
+  },
+  {
+    "id": "udroiu-cpp-pg-p385-2e4db1",
+    "work": "Sinteze de procedură penală. Partea generală, Vol. I",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 4-a, C.H. Beck, 2023",
+    "locator": "p. 385 · Competența",
+    "url": null,
+    "triggers": [
+      "art. 1",
+      "art. 21",
+      "alin",
+      "constituțională",
+      "dreptul",
+      "siij",
+      "accesul",
+      "acord",
+      "apărare",
+      "arătat",
+      "aspectul",
+      "atac",
+      "benefi",
+      "cale"
+    ],
+    "reasoning": "TEZĂ: O instituție care asigură o cale eficientă de atac și un proces echitabil, precum SIIJ, este considerată constituțională întrucât reflectă opțiunea legiuitorului național, în conformitate cu principiile statului de drept și accesului liber la justiție prevăzute în prevederile constitutionale. Decizia nr. 390/2021 a Curții Constituționale a confirmat că funcționarea SIIJ este compatibilă cu Constituția, subliniind că hotărârea CJUE din 18 mai 2021 nu poate fi interpretată ca un element care să determine o schimbare a jurisprudenței privind incidența Deciziei 2006/928/CE în controlul de constituționalitate, și implicit, o încălcare a principiilor prevăzute în art. 148 din Constituție. Această concluzie este susținută prin faptul că reglementarea privind înființarea SIIJ reprezintă o opțiune a legiuitorului național, care se alinează cu prevederile constituționale privind statul de drept și accesul liber la justiție."
   },
   {
     "id": "udroiu-cpp-pg-p386-d5ccf4",
@@ -42499,6 +42849,31 @@
     "reasoning": "TEZĂ: Declarația suspectului sau inculpatului este un mijloc de probă și un drept al acestuia, nu o obligație | CONDIȚII: Este administrată prin ascultare sau confruntare cu altele; este valabilă doar dacă este judiciară | EXCEPȚII: Nu poate beneficia de măsuri de protecție specifice martorului | VERIFICARE DOSAR: Se verifică dacă declarația este judiciară, dacă a fost ascultat și dacă a fost respectat dreptul la tăcere | CONSECINȚĂ: Suspectul/incipatul poate refuza să dea declarații și organele judiciare trebuie să depună toate demersurile legale pentru ascultare"
   },
   {
+    "id": "udroiu-cpp-pg-p638-7a1093",
+    "work": "Sinteze de procedură penală. Partea generală, Vol. I",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 4-a, C.H. Beck, 2023",
+    "locator": "p. 638",
+    "url": null,
+    "triggers": [
+      "art. 14",
+      "art. 1",
+      "cauza",
+      "dreptul",
+      "europeană",
+      "asigurarea",
+      "împotriva",
+      "vedea",
+      "dealeri",
+      "declarații",
+      "inculpatului",
+      "limba",
+      "tăcere",
+      "americii"
+    ],
+    "reasoning": "TEZĂ: Dreptul la tăcere și privilegiul împotriva autoincriminării este recunoscut ca garanție a echității procedurii, în special atunci când inculpatul este privit ca fiind în situație de risc de autoincriminare; obligația de a asigura interpretare este activă atunci când există suspiciune că inculpatul nu cunoaște limba procedurii sau când este folosită o a treia limbă; această obligație se aplică în mod efectiv și trebuie verificată înainte de a fi exercitată | CONDIȚII: Există suspiciune că inculpatul nu cunoaște limba procedurii sau este folosită o a treia limbă | EXCEPȚII: Nu este necesară asigurarea interpretării dacă inculpatul are competență în limba procedurii | VERIFICARE DOSAR: Se verifică dacă inculpatul cunoaște limba procedurii sau dacă este folosită o a treia limbă | CONSECINȚĂ: Organele judiciare trebuie să stabilească dacă este necesară interpretarea pentru a asigura echitatea procedurii (a se vedea CtEDO, Vizgirda c. Sloveniei, parag. 80-85; Comisia Europeană, decizia din 13 octombrie 1992, în cauza K. c. Austriei, p"
+  },
+  {
     "id": "udroiu-cpp-pg-p639-741cb0",
     "work": "Sinteze de procedură penală. Partea generală, Vol. I",
     "author": "Mihail Udroiu",
@@ -43922,6 +44297,31 @@
       "declarații"
     ],
     "reasoning": "TEZĂ: Declarațiile părții civile sau responsabile civilmente pot fi obținute prin confruntare sau ascultare | CONDIȚII: Când există contradicții între declarații anterioare și cele ale altor părți; ascultarea este obligatorie și se desfășoară după procedura audierii persoanei vătămate | EXCEPȚII: Confruntarea este posibilă chiar dacă partea civilă beneficiază de protecție | VERIFICARE DOSAR: Se verifică dacă există contradicții între declarații și dacă este necesară ascultarea | CONSECINȚĂ: Organul de urmărire penală poate solicita ascultarea în cursul urmăririi penale"
+  },
+  {
+    "id": "udroiu-cpp-pg-p685-d56284",
+    "work": "Sinteze de procedură penală. Partea generală, Vol. I",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 4-a, C.H. Beck, 2023",
+    "locator": "p. 685 · Probele, m ijloacele de probă și procedeele probatorii",
+    "url": null,
+    "triggers": [
+      "art. 112 CPP",
+      "art. 111 CPP",
+      "art. 81 CPP",
+      "art. 282 CPP",
+      "civile",
+      "părții",
+      "civilmente",
+      "proc",
+      "dreptul",
+      "drepturi",
+      "privire",
+      "responsabile",
+      "acesteia",
+      "avocat"
+    ],
+    "reasoning": "TEZĂ: Organul judiciar trebuie să adreseze părții civile sau responsabile civilmente întrebări privind datele personale și drepturile sale, conform art. 81 C.proc.pen. | CONDIȚII: Când există riscul ca părțea să nu poată fi audiată sau în cazul minorilor, dacă audierea repetată nu este în interesul lor | EXCEPȚII: Întrebările se repetă doar atunci când organul judiciar consideră necesar | VERIFICARE DOSAR: Se verifică dacă părțea a fost informată despre drepturile sale și dacă a fost asistată de avocat | CONSECINȚĂ: Încălcarea obligației procedurale atrage nulitatea relativă a declarației și excluderea probei conform art. 282 C.proc.pen."
   },
   {
     "id": "udroiu-cpp-pg-p686-193043",
@@ -55599,6 +55999,31 @@
     "reasoning": "TEZĂ: Eroarea de fapt în care inculpatul nu a cunoscut existența unei stări de care depinde caracterul penal al faptei este vincibilă | CONDIȚII: Necunoașterea existenței stării de rănit, constatarea imediată a stării de sănătate a martorului, continuarea activității sale post-accident, declarația inculpatului privind lipsa urmărilor traumatice | EXCEPȚII: Nu se consideră eroare invincibilă dacă inculpatul ar fi depus maximul de diligență | VERIFICARE DOSAR: Evaluarea probelor, declarația inculpatului, comportamentul în fața incidentului | CONSECINȚĂ: Nu se reține eroarea invincibilă de fapt asupra tipicității, caracterul penal al faptei este confirmat"
   },
   {
+    "id": "udroiu-cp-pg-p254-ec0425",
+    "work": "Sinteze de drept penal. Partea generală",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. C.H. Beck, București 2020 (ISBN 978-606-18-0977-6)",
+    "locator": "p. 254",
+    "url": null,
+    "triggers": [
+      "art. 3",
+      "art. 1",
+      "art. 30 CP",
+      "art. 2",
+      "eroarea",
+      "alin",
+      "infracțiunii",
+      "culpă",
+      "curtea",
+      "erorii",
+      "fapt",
+      "inculpatul",
+      "cauză",
+      "circumstanțe"
+    ],
+    "reasoning": "TEZĂ: Eroarea de fapt asupra tipicității afectează elementul intelectiv al infracțiunii, excludând intenția și conducând la culpă fără prevedere | CONDIȚII: Eroarea există la momentul părăsirii locului accidentului și constată că inculpatul nu a prevăzut rănitul este persoană cu nevoie de îngrijiri medicale | EXCEPȚII: Eroarea nu înlătură caracterul penal al faptei dacă afectează circumstanțe agravante generale sau elemente agravante | VERIFICARE DOSAR: Se verifică dacă inculpatul a cunoscut starea de rănit a martorului și dacă există necunoașterea a unei circumstanțe agravante | CONSECINȚĂ: Infracțiunea nu este incriminată din culpă, iar eroarea vindecă caracterul penal al faptei conform art. 16 alin. (1) lit. b) teza a II-a C.proc.pen. (C.A. Oradea, secția penală, decizia nr. 29/2017, nepublicată)"
+  },
+  {
     "id": "udroiu-cp-pg-p255-16cc1a",
     "work": "Sinteze de drept penal. Partea generală",
     "author": "Mihail Udroiu",
@@ -59549,6 +59974,31 @@
     "reasoning": "TEZĂ: Se aplică pedeapsa potrivit art. 43 alin. (2) C.pen. pentru infracțiuni concurente comise după rămânerea definitivă a condamnării la pedeapsă mai mare de un an și care îndeplinesc condițiile recidivei sau ale pluralității intermediare | CONDIȚII: Infracțiunile sunt comise după rămânerea definitivă a hotărârii de condamnare la pedeapsă mai mare de un an, una dintre ele este recidivă sau există pluralitate intermediară | EXCEPȚII: Nu se aplică dacă o infracțiune este în concurs cu cea care constituie primul termen al recidivei | VERIFICARE DOSAR: Se verifică dacă infracțiunile sunt comise după rămânerea definitivă a condamnării și dacă una dintre ele este recidivă sau există pluralitate intermediară | CONSECINȚĂ: Pedeapsa rezultantă se stabilește prin aplicarea regulii de concurs, cu spor fix obligatoriu, calculat prin media aritmetică a pedepsei de bază și a sporului (ex: (2+1):3=1 an spor)"
   },
   {
+    "id": "udroiu-cp-pg-p392-12e561",
+    "work": "Sinteze de drept penal. Partea generală",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. C.H. Beck, București 2020 (ISBN 978-606-18-0977-6)",
+    "locator": "p. 392",
+    "url": null,
+    "triggers": [
+      "art. 43 CP",
+      "închisoare",
+      "pedeapsa",
+      "infracțiuni",
+      "executat",
+      "restul",
+      "alin",
+      "aplică",
+      "bază",
+      "concurente",
+      "inculpatul",
+      "rămas",
+      "recidivei",
+      "art. 43 alin. (2) C.pen."
+    ],
+    "reasoning": "TEZĂ: Art. 43 alin. (2) C.pen. prevădă aplicarea tratamentului sancționator al concursului de infracțiuni înainte de cel al recidivei, care determină o pedeapsă de bază și un spor, iar restul rămas de executat se adună la această pedeapsă | CONDIȚII: Există infracțiuni concurente comise în stare de recidivă, pedeapsa inițială este de 3 ani, restul rămas este de 3 ani | EXCEPȚII: Nu se aplică tratamentul sancționator al recidivei înainte de cel al concursului | VERIFICARE DOSAR: Se verifică data săvârșirii ultimei infracțiuni concurente și dacă pedepsa de la primul termen a fost executată | CONSECINȚĂ: Pedeapsa finală este de 9 ani închisoare, cu 3 ani mai mică decât în lipsa art. 43 alin. (2) C.pen."
+  },
+  {
     "id": "udroiu-cp-pg-p393-fcb9aa",
     "work": "Sinteze de drept penal. Partea generală",
     "author": "Mihail Udroiu",
@@ -63424,6 +63874,31 @@
     "reasoning": "TEZĂ: Aplicarea pedepsei complementare a interzicerii drepturilor este posibilă fără condamnare, fără cuantum minim de pedeapsă închisoară, pe lângă amenză, pe o durată maximă de 5 ani, pentru cincisprezece drepturi, inclusiv instituții prevăzute ca măsuri de siguranță, și se execută de la data rămânerii definitive a hotărârii, chiar în cazul suspendării executării pedepsei închisoare | CONDIȚII: nu este condiționată de condamnare, nu necesită cuantum minim de pedeapsă închisoară, poate fi aplicată pe lângă amenză, durată maximă de 5 ani, drepturi interzise sunt cincisprezece, inclusiv instituții de siguranță | EXCEPȚII: nu se poate aplica pe lângă detențiunea pe viață | VERIFICARE DOSAR: se verifică dacă există condamnare, dacă pedeapsa închisoară este de cel puțin 2 ani, dacă se aplică pe lângă amenză, dacă durata este până la 5 ani, dacă sunt interzise cincisprezece drepturi, dacă se execută de la data rămânerii definitive a hotărârii | CONSECINȚĂ: neexecutarea sau sustragerea pedepsei complementare constituie infracțiune (art. 288"
   },
   {
+    "id": "udroiu-cp-pg-p527-4b6249",
+    "work": "Sinteze de drept penal. Partea generală",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. C.H. Beck, București 2020 (ISBN 978-606-18-0977-6)",
+    "locator": "p. 527 · Pedepsele",
+    "url": null,
+    "triggers": [
+      "art. 58 CP",
+      "art. 1",
+      "art. 67 CP",
+      "art. 45 CP",
+      "art. 85 CP",
+      "pedeapsa",
+      "pedepsei",
+      "complementare",
+      "drepturi",
+      "exercitării",
+      "unor",
+      "instanța",
+      "aplicării",
+      "complementară"
+    ],
+    "reasoning": "TEZĂ: Pedeapsa complementară a interzicerii exercitării unor drepturi nu se aplică în cazul detențiunii pe viață (art. 58 C.pen.) | CONDIȚII: Instanța stabilește detențiune pe viață sau o înlocuiește cu pedeapsă închisoară | EXCEPȚII: Nu se aplică pentru minori, nu se execută în cazul amânării fără revocare | VERIFICARE DOSAR: Se verifică dacă pedeapsa principală este detențiune pe viață, dacă există amânare și dacă a fost revocată | CONSECINȚĂ: În caz de detențiune pe viață, nu se aplică interzicerea exercitării drepturilor; dacă este înlocuită cu pedeapsă închisoară, se aplică interzicerea pentru 5 ani (art. 58 C.pen.)"
+  },
+  {
     "id": "udroiu-cp-pg-p528-2c25ad",
     "work": "Sinteze de drept penal. Partea generală",
     "author": "Mihail Udroiu",
@@ -63997,6 +64472,31 @@
       "prevăzute"
     ],
     "reasoning": "TEZĂ: Sancțiunea cu amenda este justificată în cazul săvârșirii infracțiunilor prevăzute de art. 181 alin. (1) și art. 244 alin. (2) C.pen. | CONDIȚII: Depunerea de documente falsificate, încasarea sumei de 1.783.352,54 lei, nerezilierea contractului din lipsa justificărilor financiare | EXCEPȚII: Nu există indicatii că obiectul de activitate a fost deturnat ilicit | VERIFICARE DOSAR: Prezența documentelor falsificate, faptul că contractul a fost păstrat, relațiile cu Oficiul Registrului Comerțului | CONSECINȚĂ: Amenda de 500 lei/oră, pentru 250 zile (art. 181 alin. (1)) și 180 zile (art. 244 alin. (2)) C.pen., în total 21.500 lei"
+  },
+  {
+    "id": "udroiu-cp-pg-p549-3f2d39",
+    "work": "Sinteze de drept penal. Partea generală",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. C.H. Beck, București 2020 (ISBN 978-606-18-0977-6)",
+    "locator": "p. 549 · Pedepsele",
+    "url": null,
+    "triggers": [
+      "art. 39",
+      "art. 1",
+      "aplicarea",
+      "complementare",
+      "pedepsei",
+      "unor",
+      "constând",
+      "impune",
+      "inculpată",
+      "pedepse",
+      "prevederile",
+      "societatea",
+      "alin",
+      "amendă"
+    ],
+    "reasoning": "TEZĂ: Se aplică o sumă minimă de 1 00 lei ca zile-amendă conform art. 39 alin. (1) lit. c) C.pen. și se aplică pedepse complementare prevăzute de art. 136 alin. (3) lit. d), art. 181 alin. (I) și art. 139 C.pen. | CONDIȚII: Situația de profit mic, încălcare a prevederilor contractuale, utilizarea documentelor false, activitatea în cadrul unui adăpost de animale | EXCEPȚII: Nu se aplică pedepsa de dizolvare a persoanei juridice (art. 139 C.pen.) și nu se aplică supravegherea judiciară (C.A. Ploiești, dec. nr. 367 din 22) | VERIFICARE DOSAR: Prezența documentelor contabile, natura activității infracționale, încălcare a prevederilor contractuale | CONSECINȚĂ: Plata amendei, interzicerea participării la proceduri de achiziții publice, publicarea hotărârii în presa centrală"
   },
   {
     "id": "udroiu-cp-pg-p550-8c0f05",
@@ -66772,6 +67272,31 @@
       "legii civile"
     ],
     "reasoning": "TEZĂ: Repararea prejudiciului se face conform dispozițiilor legii civile | CONDIȚII: prin restituirea lucrului, restabilirea situației anterioare sau plată de sumă în cazul în care repararea în natură nu este posibilă | EXCEPȚII: nu se includ cheltuielile judiciare avansate de stat, care au natură bugetară | VERIFICARE DOSAR: se verifică dacă există daune materiale sau morale stabilite de instanță și dacă sunt incluse cheltuielile de judecată ale părții vătămate | CONSECINȚĂ: se aplică obligațiile civile de recuperare a prejudiciului conform legii civile, fără a se include cheltuielile judiciare avansate de stat"
+  },
+  {
+    "id": "udroiu-cp-pg-p640-452af0",
+    "work": "Sinteze de drept penal. Partea generală",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. C.H. Beck, București 2020 (ISBN 978-606-18-0977-6)",
+    "locator": "p. 640",
+    "url": null,
+    "triggers": [
+      "art. 56",
+      "art. 85 CP",
+      "supraveghere",
+      "schimbarea",
+      "trebuie",
+      "persoana",
+      "prealabil",
+      "anunțată",
+      "documente",
+      "impuse",
+      "locuinței",
+      "locului",
+      "măsuri",
+      "măsurile"
+    ],
+    "reasoning": "TEZĂ: Persoana supravegheată trebuie să anunțe în prealabil schimbarea locuinței, orice deplasare depășind 5 zile și întoarcerea; comunicarea schimbării locului de muncă și a informațiilor privind mijloacele de existență este obligatorie; aceste măsuri sunt obligatorii și cumulative și trebuie reflectate în hotărârea judecătorească (art. 56-57 Legea nr. 252/2013) | CONDIȚII: Anunțarea schimbării locuințe, deplasării >5 zile, întoarcerea, schimbarea locului de muncă, comunicarea mijloacelor de existență | EXCEPȚII: Nu există excepții menționate în pasaj | VERIFICARE DOSAR: Consilierul de probațiune verifică periodic datele fumizate, solicită documente privind structura familială, locul de muncă, situația locativă și mijloacele de existență | CONSECINȚĂ: Nu se poate modifica sau înceta măsurile de supraveghere pe durata termenului, doar pentru obligațiile impuse de instanță"
   },
   {
     "id": "udroiu-cp-pg-p641-0f7982",
@@ -69770,6 +70295,31 @@
       "pedeapsa"
     ],
     "reasoning": "TEZĂ: Instanța trebuie să anuleze liberarea condiționată atunci când sunt îndeplinite condițiile prevăzute de art. 105 alin. (1) C.pen. | CONDIȚII: Cauza anulării este anterioară rămânerii definitive a hotărârii; infracțiunea este descoperită înainte de expirarea termenului de supraveghere; persoana liberată este identificată ca infractor | EXCEPȚII: Nu se aplică anularea dacă pedeapsa stabilită nu este închisoarea | VERIFICARE DOSAR: Se verifică dacă infracțiunea a fost comisă înainte de rămânerea definitivă a hotărârii și dacă persoana este identificată ca infractor | CONSECINȚĂ: Instanța dispune anularea liberării condiționate și aplică tratamentul sancționator al pluralității de infracțiuni sau al recidivii; dacă pedeapsa rezultantă permite, poate acorda nouă liberare condiționată cu termen de supraveghere calculat de la data primei liberări"
+  },
+  {
+    "id": "udroiu-cp-pg-p749-224489",
+    "work": "Sinteze de drept penal. Partea generală",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. C.H. Beck, București 2020 (ISBN 978-606-18-0977-6)",
+    "locator": "p. 749 · Individualizarea pedepselor",
+    "url": null,
+    "triggers": [
+      "art. 105 CP",
+      "art. 130 CP",
+      "art. 129",
+      "liberării",
+      "anularea",
+      "condiționată",
+      "condiționate",
+      "dispune",
+      "executarea",
+      "infracțiuni",
+      "liberarea",
+      "pedepsei",
+      "instanța",
+      "dispus"
+    ],
+    "reasoning": "TEZĂ: Aplicarea tratamentului sancționator al pluralității de infracțiuni prevăzut în noul Cod penal, inclusiv anularea liberării condiționate în anumite ipoteze, conform art. 105 alin. (2) C.pen. și art. 130 C.pen. | CONDIȚII: S-a dispus liberarea condiționată pentru infracțiuni săvârșite sub imperiul noului Cod penal, iar în cazul infracțiunilor ulterioare, există o diferență de grad de pericol social și se dovedește reintegrarea socială | EXCEPȚII: Nu se anulează liberarea condiționată dacă infracțiunea în minorat nu este descoperită în termenul de supraveghere | VERIFICARE DOSAR: Se verifică dacă există o infracțiune în minorat descoperită în timpul supravegherii și dacă a fost aplicată o măsură educativă privativă de libertate | CONSECINȚĂ: Se anulează liberarea condiționată în cazul descoperirii infracțiunii în minorat în timpul supravegherii, aplicându-se art. 129 alin. (2)-(4) C.pen."
   },
   {
     "id": "udroiu-cp-pg-p750-9c167d",
@@ -78970,6 +79520,31 @@
       "primă instanță"
     ],
     "reasoning": "TEZĂ: În calitate de instanță, judecătoria are competența de a decide privind aplicarea sancțiunii penale | CONDIȚII: Când se întâmplă ocazia judecării în primă instanță sau a căilor ordinare de atac | EXCEPȚII: Nu este menționată nicio excepție | VERIFICARE DOSAR: Se verifică dacă există ocazia judecării în primă instanță sau a căilor ordinare de atac | CONSECINȚĂ: Se aplică decizia în cadrul procedurii penale"
+  },
+  {
+    "id": "udroiu-cpp-ps2-p783-849ba7",
+    "work": "Sinteze de procedură penală. Partea specială, Vol. II",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 4-a, C.H. Beck, 2023",
+    "locator": "p. 783 · Căile extraordinare de atac",
+    "url": null,
+    "triggers": [
+      "art. 6",
+      "art. 465",
+      "art. 5",
+      "art. 8",
+      "ctedo",
+      "consecințele",
+      "convenție",
+      "hotărârea",
+      "grave",
+      "condamnare",
+      "constatat",
+      "continuă",
+      "definitivă",
+      "echitabil"
+    ],
+    "reasoning": "TEZĂ: Reabilitarea nu este temei pentru respingerea cererii de revizuire conform art. 465 alin. (I) C.proc.pen. și nu oprește consecințele grave ale încălcărilor Convenției, în special ale art. 6 parag. I și art. I O, ceea ce implică rejudecarea cauzei pentru a asigura echitatea procesului (I. C. C.J., dec. nr. 179/2016, 420/2009) | CONDIȚII: Încălcarea art. 6 parag. I sau art. I O din Convenție, fără a fi reabilitată, și fără a fi asigurată echitatea procesului | EXCEPȚII: Reabilitarea oprește consecințele grave doar dacă încălcarea a fost înlăturată și procesul a fost echitabil | VERIFICARE DOSAR: Se verifică dacă încălcarea a fost constatată de CtEDO și dacă consecințele grave continuă să se producă | CONSECINȚĂ: Rejudecarea cauzei este obligatorie pentru a asigura caracterul echitabil al procesului penal"
   },
   {
     "id": "udroiu-cpp-ps2-p784-50cac6",
@@ -95972,6 +96547,31 @@
     "reasoning": "TEZĂ: Plângerea penală este validă dacă indică încadrarea în drept a faptei | CONDIȚII: Aducerea la cunoștință a actelor materiale care alcătuiesc conținutul constitutiv al unei infracțiuni; lipsește indicarea făptuitorului sau mijloacelor de probă | EXCEPȚII: Nu se permite restituirea pe cale administrativă a plângerii greșit îndreptate petentului cu indicarea organului competent | VERIFICARE DOSAR: Se verifică dacă plângerea indică fapta, dacă este îndreptată la organul competență, dacă sunt prezentate elemente esențiale | CONSECINȚĂ: În caz de lipsă a condițiilor esențiale, se clasă; în caz de greșit îndreptare, se trimite pe cale administrativă la organul competent"
   },
   {
+    "id": "udroiu-cpp-ps1-p47-85829c",
+    "work": "Sinteze de procedură penală. Partea specială, Vol. I",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 4-a, C.H. Beck, București 2023",
+    "locator": "p. 47 · Urmărirea penală",
+    "url": null,
+    "triggers": [
+      "art. 130",
+      "art. 1",
+      "europene",
+      "penală",
+      "persoană",
+      "plângerea",
+      "teritoriul",
+      "autorităților",
+      "competent",
+      "infracțiuni",
+      "judiciar",
+      "legea",
+      "organul",
+      "republicată"
+    ],
+    "reasoning": "TEZĂ: Plângerea depusă de o persoană rezidentă în România pentru o infracțiune comisă în afara teritoriului românesc este transmisă organului competență din țara în care a fost comisă infracțiunea | CONDIȚII: Plângerea este depusă de o persoană rezidentă în România și infracțiunea a fost comisă în teritoriul unui alt stat membru al UE | EXCEPȚII: În cazul statelor care nu sunt membre ale UE, se procedează prin intermediul autorităților centrale prevăzute la art. 1 | VERIFICARE DOSAR: Se verifică dacă plângerea a fost depusă de o persoană rezidentă în România și dacă infracțiunea a fost comisă în afara teritoriului românesc | CONSECINȚĂ: Plângerea este transmisă organului competență din țara în care a fost comisă infracțiunea, direct sau prin intermediul autorităților centrale prevăzute la art. 1, dacă statul nu este membru al UE"
+  },
+  {
     "id": "udroiu-cpp-ps1-p47-33adfc",
     "work": "Sinteze de procedură penală. Partea specială, Vol. I",
     "author": "Mihail Udroiu",
@@ -97320,6 +97920,31 @@
       "bunurilor"
     ],
     "reasoning": "TEZĂ: Secretul profesional al avocatului este opozabil organelor de urmărire penală, cu excepția situației în care clientul a dat acordul pentru divulgare | CONDIȚII: Clientul trebuie să fie de acord ca informațiile să fie divulgate organelor de anchetă | EXCEPȚII: Nu se aplică dacă clientul nu a dat acordul | VERIFICARE DOSAR: Se verifică dacă clientul a exprimat acordul scris sau oral pentru divulgare | CONSECINȚĂ: Avocatul poate fi audiat ca martor doar în ipoteze strict definite, iar divulgarea informațiilor este permisă doar cu acordul clientului"
+  },
+  {
+    "id": "udroiu-cpp-ps1-p90-bf1279",
+    "work": "Sinteze de procedură penală. Partea specială, Vol. I",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 4-a, C.H. Beck, București 2023",
+    "locator": "p. 90",
+    "url": null,
+    "triggers": [
+      "art. 1",
+      "art. 139 CPP",
+      "alin",
+      "proc",
+      "dintre",
+      "acesta",
+      "altă",
+      "apără",
+      "avocat",
+      "avocatul",
+      "cadrul",
+      "cazuri",
+      "cursul",
+      "date"
+    ],
+    "reasoning": "TEZĂ: Supravegherea tehnică și obținerea datelor privind tranzacțiile financiare pot fi încuviințate de judecător de drepturi și libertăți în raporturile dintre avocat și suspect, inculpat sau altă persoană apără, dacă avocatul săvârșește sau pregătește săvârșirea unei infracțiuni prevăzute de art. 139 alin. (4) și art. 146 alin. (6) C.proc.pen. | CONDIȚII: Există o infracțiune prevăzută de art. 139 alin. (4) și art. 146 alin. (6) C.proc.pen. și avocatul este implicat în săvârșirea sau pregătirea acestei infracțiuni | EXCEPȚII: Nu se aplică în cazurile în care avocatul nu are implicare în infracțiune | VERIFICARE DOSAR: Se verifică dacă avocatul a săvârșit sau pregătește săvârșirea unei infracțiuni prevăzute de art. 139 alin. (4) și art. 146 alin. (6) C.proc.pen. | CONSECINȚĂ: Procedeele probatorii pot fi încuviințate de judecător în cursul urmăririi penale, în cazuri urgente și de procuror"
   },
   {
     "id": "udroiu-cpp-ps1-p91-9add08",
@@ -99444,6 +100069,31 @@
       "dosarul"
     ],
     "reasoning": "TEZĂ: Obligativitatea efectuării unei expertize medico-legale în sesizarea procurorului indiferent de anteriorul efectuare | CONDIȚII: Când sesizarea este formulată de procuror, indiferent dacă se referă la confirmarea sau înlocuirea măsurii internării medicale | EXCEPȚII: Când procurorul a dispus o clasare imediată pe baza expertizei medico-legale, judecătorul poate folosi concluziile existente fără a efectua o nouă expertiză | VERIFICARE DOSAR: Se verifică dacă există acte medico-legale care confirmă starea de bolnavie mintală sau consum cronic de substanțe psihoactive și dacă pericolul pentru siguranța publică este concret | CONSECINȚĂ: Confirmarea măsurii internării medicale este posibilă doar dacă există neîntrunirea tipicității subiective a infracțiunii sau o cauză de neimputabilitate, iar în cazul clasării, măsura este încetată"
+  },
+  {
+    "id": "udroiu-cpp-ps1-p164-c72675",
+    "work": "Sinteze de procedură penală. Partea specială, Vol. I",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 4-a, C.H. Beck, București 2023",
+    "locator": "p. 164",
+    "url": null,
+    "triggers": [
+      "art. 11",
+      "art. 109 CP",
+      "art. 16",
+      "art. 1",
+      "măsurii",
+      "internării",
+      "alin",
+      "medicale",
+      "provizorii",
+      "teza",
+      "există",
+      "medical",
+      "dispune",
+      "încetarea"
+    ],
+    "reasoning": "TEZĂ: În cazul în care din actele medico-legale sau din alte probe administrate judecătorul de cameră preliminară constată că nu sunt îndeplinite condițiile prevăzute de art. 11O C.pen., dar persoana internată prezintă un pericol pentru societate datorită unei boli, inclusiv a unei boli provocate de consum cronic de alcool sau alte substanțe psihoactive, atunci poate fi admisă sesizarea procurorului de înlocuire a măsurii internării medicale provizorii cu obligarea provizorie la tratament medical. Această soluție se aplică atunci când nu există temei legal pentru menținerea măsurii internării, dar pericolul pentru societate persistă din cauza stării de sănătate a persoanei. În plus, dacă procurorul a dispus o soluție de clasare față de suspect sau inculpat în temeiul neîntrunirii tipicității subiective a infracțiunii sau în baza unei cauze de neimputabilitate, atunci nu poate fi confirmată măsura internării medicale provizorii, ci trebuie să se înceteze aceasta. În cazul în care s-a produs însănătoșirea persoanei sau a intervenit o am"
   },
   {
     "id": "udroiu-cpp-ps1-p165-b06e0a",
@@ -104621,6 +105271,31 @@
     "reasoning": "TEZĂ: Organele de urmărire penală au obligația de a identifica victimele și de a le audia | CONDIȚII: În cazul în care victima este membru al familiei unei persoane decedate din cauza unei infracțiuni | EXCEPȚII: Obligația se aplică în mod rezonabil, nu absolut | VERIFICARE DOSAR: Se verifică dacă au fost identificate și audite persoanele vătămate și dacă au fost incluse în procedura de cameră preliminară | CONSECINȚĂ: Rechizitoriul este neregulat dacă nu menționează fapta și drepturile persoanelor vătămate, iar judecătorul de cameră preliminară nu poate exclude participarea acestora"
   },
   {
+    "id": "udroiu-cpp-ps1-p329-c70614",
+    "work": "Sinteze de procedură penală. Partea specială, Vol. I",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 4-a, C.H. Beck, București 2023",
+    "locator": "p. 329 · Camera preliminară",
+    "url": null,
+    "triggers": [
+      "art. 281 CPP",
+      "art. 282 CPP",
+      "probă",
+      "analiza",
+      "încuviințat",
+      "legalitatea",
+      "pildă",
+      "probatoriu",
+      "dreptul",
+      "drepturi",
+      "libertăți",
+      "mijloacelor",
+      "probelor",
+      "proc"
+    ],
+    "reasoning": "TEZĂ: În contextul verificării legalității administrării probelor în cursul urmăririi penale, este obligatorie analiza dacă dreptul la apărare al inculpatului a fost respectat, inclusiv prin examinarea cazurilor de nulitate absolută prevăzute de dispozițiile care reglementează administrarea probelor și a procedeelor probatorii. Această verificare se face în cadrul procesului de administrare a probelor, atât pentru actele de sesizare (cum ar fi plângerea sau denunțul), cât și pentru mijloacele de probă admise ca elemente de susținere a rechizitoriului. Deși aceste acte nu au natura unor mijloace de probă administrate în procesul penal, este esențial să se asigure respectarea principiilor de legalitate și loialitate a procedurii, în special prin raportarea la actele care au dispus, încuviințat sau confirmat procedeul probatoriu. În acest sens, orice încuviințare a unei percheziții domiciliare de către un judecător de drepturi și libertăți dintr-o instanță inferioară în gradul competenței materiale sau personal, sau autorizarea unei supr"
+  },
+  {
     "id": "udroiu-cpp-ps1-p329-0469c4",
     "work": "Sinteze de procedură penală. Partea specială, Vol. I",
     "author": "Mihail Udroiu",
@@ -108494,6 +109169,31 @@
     "reasoning": "TEZĂ: Parlamentul are obligația de a verifica respectarea condițiilor constituționale și legale decretului Președintelui | CONDIȚII: instituirea stării de urgență, prezența în sesiune, respectarea art. 93 alin. (2) | EXCEPȚII: nu se aplică pentru măsuri altele decât instituirea stării de urgență | VERIFICARE DOSAR: conținutul decretului și a hotărârilor parlamentare | CONSECINȚĂ: sancțiunea exercitării ultra vires a competențelor legale"
   },
   {
+    "id": "udroiu-cpp-ps1-p455-2dcaf4",
+    "work": "Sinteze de procedură penală. Partea specială, Vol. I",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 4-a, C.H. Beck, București 2023",
+    "locator": "p. 455 · Judecata",
+    "url": null,
+    "triggers": [
+      "cauze",
+      "decretul",
+      "penale",
+      "președintelui",
+      "acțiunii",
+      "administrative",
+      "aprilie",
+      "calificate",
+      "condițiile",
+      "constituie",
+      "cripției",
+      "împiedicată",
+      "norme administrative",
+      "punerea în mișcare a acțiunii penale"
+    ],
+    "reasoning": "TEZĂ: Decretul Președintelui nr. 195/2020 și D.P. nr. 240/2020 nu pot fi calificate ca dispoziții ale unei legi care împiedică punerea în mișcare a acțiunii penale sau judecarea unei cauze deoarece sunt norme administrative | CONDIȚII: Aceste decr e nu au caracter de lege și nu au rol de a suspenda punerea în mișcare a acțiunii penale | EXCEPȚII: Nu există excepții menționate în text | VERIFICARE DOSAR: Se verifică dacă decretul are caracter de lege și dacă este aplicabil ca cauză de suspendare a prescripției răspunderii penale | CONSECINȚĂ: Nu se aplică suspendarea prescripției răspunderii penale conform C.pen."
+  },
+  {
     "id": "udroiu-cpp-ps1-p456-f8291a",
     "work": "Sinteze de procedură penală. Partea specială, Vol. I",
     "author": "Mihail Udroiu",
@@ -111516,6 +112216,31 @@
       "baza"
     ],
     "reasoning": "TEZĂ: Prima instanță are obligația de a proceda la audierea inculpaților în faza de judecată | CONDIȚII: Inculpatul nu se prezintă la judecată și nu este audiat, iar judecata se desfășoară fără audiere nemijlocită și contradictoriu | EXCEPȚII: Nu se aplică dacă inculpatul este reprezentat de apărător și acesta a făcut dovada legăturii cu inculpat | VERIFICARE DOSAR: Se verifică dacă există probă a faptului că inculpatul nu s-a prezentat și dacă a fost audiat în faza de urmărire penală | CONSECINȚĂ: Se impune rejudecarea cauzei în primă instanță pentru neconformitatea cu art. 351 C.proc.pen. și principiile de nemijlocire și contradictoriu"
+  },
+  {
+    "id": "udroiu-cpp-ps1-p548-b67bfc",
+    "work": "Sinteze de procedură penală. Partea specială, Vol. I",
+    "author": "Mihail Udroiu",
+    "edition": "Ed. a 4-a, C.H. Beck, București 2023",
+    "locator": "p. 548",
+    "url": null,
+    "triggers": [
+      "art. 3",
+      "art. 8 CPP",
+      "art. 6 CEDO",
+      "art. 42",
+      "art. 20",
+      "instanță",
+      "probe",
+      "proc",
+      "alin",
+      "jurisdicție",
+      "legale",
+      "prima",
+      "procurorul",
+      "administrarea"
+    ],
+    "reasoning": "TEZĂ: Dreptul la dublă analiză, la apărare și la un proces echitabil, prevăzut de art. 3 8 alin. (2), art. I O alin. (5), art. 6 CEDO și art. 20 alin. (2) Constituția României, C.proc.pen. teza I și C.A. Ploiești nr. 1189 din 1 ianuarie 2017 | CONDIȚII: Propunerea de probe trebuie să includă teza probantă, mijloacele de probă, locul lor și identitatea/adresa martorilor și experților | EXCEPȚII: Nu se aplică dacă propunerea nu îndeplinește condițiile prevăzute | VERIFICARE DOSAR: Se verifică dacă propunerea de probe este completă și dacă a fost puse în dezbatere contradictoriu | CONSECINȚĂ: În caz de neîndeplinire, instanța respinge propunerea; dacă sunt excluse probe în camera preliminară, procurorul poate solicita efectuarea lor în cursul judecății"
   },
   {
     "id": "udroiu-cpp-ps1-p549-04f12f",
