@@ -1,0 +1,38 @@
+{
+  "packID": "ro.lexpenal.doctrine.exhaustive.cp-cpp",
+  "version": "2026.12.23",
+  "updatedAt": "2026-12-23T11:59:11Z",
+  "title": "Pachet Doctrinar Exhaustiv — Drept penal & Procedură penală",
+  "summary": "Reguli executabile distilate (TEZĂ | CONDIȚII | EXCEPȚII | VERIFICARE DOSAR | CONSECINȚĂ) cu citare bibliografică, fără text verbatim.",
+  "totalMethods": 1097,
+  "byteSize": 1356990,
+  "sha256": "cc787127b458d0bf2aede51ea0db6c023fc3fbc5376347ac4cbed5d3f4ffc9d9",
+  "downloadURL": "https://raw.githubusercontent.com/raresmihailcristea-cmyk/lexpenal-doctrine-packs/main/cp-cpp-exhaustive/doctrine_pack_exhaustive.json",
+  "volumes": [
+    {
+      "title": "Drept penal. Partea specială",
+      "edition": "Ed. a 6-a, C.H. Beck, București 2019",
+      "methodCount": 574
+    },
+    {
+      "title": "Sinteze de procedură penală. Partea generală, Vol. I",
+      "edition": "Ed. a 4-a, C.H. Beck, 2023",
+      "methodCount": 128
+    },
+    {
+      "title": "Sinteze de drept penal. Partea generală",
+      "edition": "Ed. C.H. Beck, București 2020 (ISBN 978-606-18-0977-6)",
+      "methodCount": 127
+    },
+    {
+      "title": "Sinteze de procedură penală. Partea specială, Vol. II",
+      "edition": "Ed. a 4-a, C.H. Beck, 2023",
+      "methodCount": 122
+    },
+    {
+      "title": "Sinteze de procedură penală. Partea specială, Vol. I",
+      "edition": "Ed. a 4-a, C.H. Beck, București 2023",
+      "methodCount": 134
+    }
+  ]
+}
